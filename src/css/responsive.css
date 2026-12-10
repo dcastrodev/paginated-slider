@@ -1,0 +1,63 @@
+/* Responsivo  */
+
+@media(min-width: 2000px){
+    body{
+        overflow: hidden;
+    }
+    #mascaraBkg{
+        scale: 2;
+    }
+}
+
+@media(min-width: 1910px){
+    .seta, article, #bulletIndication{
+        scale: 1.2;
+    }
+}
+
+@media(max-width: 678px){
+    body{
+        justify-content: center;
+    }
+    article{
+        margin-left: 0px;
+    }
+
+    .seta{
+        opacity: 0.9;
+        scale: 0.9;
+        border-radius: 10px;
+    }
+}
+
+@media(max-width: 500px){
+    article{
+        scale: 0.9;
+    }
+}
+
+@media(max-width: 450px){
+    .seta{
+        top: 0;
+        scale: 1;
+        opacity: 0.8;
+        transform: none;
+        align-self: flex-end;
+        bottom: 15vh;
+        padding: 0 30px;
+    }
+
+    .seta.direita{
+        right: 20%;
+    }
+
+    .seta.esquerda{
+        left: 20%;
+    }
+}
+
+@media(max-height: 600px) and (max-width: 400px){
+    .seta{
+        bottom: 10vh;
+    }
+}
